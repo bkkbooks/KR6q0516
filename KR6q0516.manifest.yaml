@@ -1,0 +1,495 @@
+canonical_identifier: bkk:krp/KR6q0516/v1
+canonical_location: https://kanripo.org/bkk/KR6q0516/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 長目電禪師語錄
+  identifiers:
+    alt_id:
+    - J37nB391
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/J/J37/J37nB391.xml
+    old_id: J37nB391
+  edition:
+    short: bkk
+editions:
+- short: 嘉興
+  label: 嘉興
+  source_xml_id: wit.orig
+- short: J
+assets:
+  parts:
+  - {seq: 0, filename: KR6q0516_000.yaml, hash: 'sha256:3e74b128850364e19a26ec05dc2dac0238b8b04e170eaa49dd57641ba889ba72'}
+  - {seq: 1, filename: KR6q0516_001.yaml, hash: 'sha256:a5e42b591b121905908781ed1a5c894e6ed225696486abf32ea16e129894959d'}
+  - {seq: 2, filename: KR6q0516_002.yaml, hash: 'sha256:3f7e5d3244c898b5ecdfa29155a30bc35c8cde3612d0713d8210fb815b711b72'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6q0516_000.markers.yaml, hash: 'sha256:62c156673fdd4f1ac76a2277d6d415c95189d752c8adfad3eaee821daee31cc7'}
+  - {seq: 1, role: markers, filename: assets/KR6q0516_001.markers.yaml, hash: 'sha256:c7e6db6ae46837b35b295fe521c205f744ccc22587751812d0ccf8351a14603c'}
+  - {seq: 2, role: markers, filename: assets/KR6q0516_002.markers.yaml, hash: 'sha256:363f0486fbca1eb9f85907625d2f948d563b8d8196ed2b3950588e469941658d'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6q0516_J_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: 敘
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6q0516_J_000-mulu-2
+    span:
+    - front
+    - 761
+    - 761
+  label: 目錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0516_J_001-juan-start
+    span:
+    - body
+    - 0
+    - 5321
+  label: 長目電禪師語錄卷之上
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0516_J_001-mulu-1
+    span:
+    - body
+    - 6
+    - 6
+  label: 住彌陀寺
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0516_J_001-mulu-2
+    span:
+    - body
+    - 1350
+    - 1350
+  label: 住湧金寺
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0516_J_001-mulu-3
+    span:
+    - body
+    - 2290
+    - 2290
+  label: 住河西縣圓明寺
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0516_J_001-mulu-4
+    span:
+    - body
+    - 4688
+    - 4688
+  label: 住臨安府寶覺禪院
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0516_J_002-juan-start
+    span:
+    - body
+    - 0
+    - 4130
+  label: 長目電禪師語錄卷之下
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0516_J_002-mulu-1
+    span:
+    - body
+    - 6
+    - 6
+  label: 示眾
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0516_J_002-mulu-2
+    span:
+    - body
+    - 1202
+    - 1202
+  label: 機緣
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0516_J_002-mulu-3
+    span:
+    - body
+    - 1829
+    - 1829
+  label: 頌古
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0516_J_002-mulu-4
+    span:
+    - body
+    - 1831
+    - 1831
+  label: 世尊初生
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0516_J_002-mulu-5
+    span:
+    - body
+    - 1863
+    - 1863
+  label: 睹明星
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0516_J_002-mulu-6
+    span:
+    - body
+    - 1894
+    - 1894
+  label: 文殊秉劍
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0516_J_002-mulu-7
+    span:
+    - body
+    - 1926
+    - 1926
+  label: 乾闥婆王獻樂迦葉三度作舞
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0516_J_002-mulu-8
+    span:
+    - body
+    - 1966
+    - 1966
+  label: 女子入定
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0516_J_002-mulu-9
+    span:
+    - body
+    - 1998
+    - 1998
+  label: 達摩西歸
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0516_J_002-mulu-10
+    span:
+    - body
+    - 2030
+    - 2030
+  label: 文殊三處度夏
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0516_J_002-mulu-11
+    span:
+    - body
+    - 2064
+    - 2064
+  label: 產難因緣
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0516_J_002-mulu-12
+    span:
+    - body
+    - 2096
+    - 2096
+  label: 南泉斬貓
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0516_J_002-mulu-13
+    span:
+    - body
+    - 2128
+    - 2128
+  label: 趙州布衫
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0516_J_002-mulu-14
+    span:
+    - body
+    - 2160
+    - 2160
+  label: 德山托缽
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0516_J_002-mulu-15
+    span:
+    - body
+    - 2192
+    - 2192
+  label: 東司上不可與汝說佛法
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0516_J_002-mulu-16
+    span:
+    - body
+    - 2230
+    - 2230
+  label: 懶融見二祖百鳥不啣花
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0516_J_002-mulu-17
+    span:
+    - body
+    - 2268
+    - 2268
+  label: 百丈捲席
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0516_J_002-mulu-18
+    span:
+    - body
+    - 2300
+    - 2300
+  label: 婆子燒庵
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0516_J_002-mulu-19
+    span:
+    - body
+    - 2332
+    - 2332
+  label: 倩女離魂
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0516_J_002-mulu-20
+    span:
+    - body
+    - 2364
+    - 2364
+  label: 丹霞燒佛
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0516_J_002-mulu-21
+    span:
+    - body
+    - 2396
+    - 2396
+  label: 九峰不肯首座
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0516_J_002-mulu-22
+    span:
+    - body
+    - 2430
+    - 2430
+  label: 雲門打殺世尊
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0516_J_002-mulu-23
+    span:
+    - body
+    - 2464
+    - 2464
+  label: 那吒析骨
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0516_J_002-mulu-24
+    span:
+    - body
+    - 2488
+    - 2488
+  label: 佛身充滿於法界
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0516_J_002-mulu-25
+    span:
+    - body
+    - 2523
+    - 2523
+  label: 法華經云若人散亂心云云
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0516_J_002-mulu-26
+    span:
+    - body
+    - 2562
+    - 2562
+  label: 知見立知即無明本
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0516_J_002-mulu-27
+    span:
+    - body
+    - 2598
+    - 2598
+  label: 應無所住
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0516_J_002-mulu-28
+    span:
+    - body
+    - 2630
+    - 2630
+  label: 雜偈
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0516_J_002-mulu-29
+    span:
+    - body
+    - 2632
+    - 2632
+  label: 參禪
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0516_J_002-mulu-30
+    span:
+    - body
+    - 2914
+    - 2914
+  label: 山居
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0516_J_002-mulu-31
+    span:
+    - body
+    - 3276
+    - 3276
+  label: 佛事
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0516_J_002-mulu-32
+    span:
+    - body
+    - 3278
+    - 3278
+  label: 顯庵和尚入塔
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0516_J_002-mulu-33
+    span:
+    - body
+    - 3449
+    - 3449
+  label: 悼開郡李太守
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0516_J_002-mulu-34
+    span:
+    - body
+    - 3511
+    - 3511
+  label: 挽野竹和尚
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0516_J_002-mulu-35
+    span:
+    - body
+    - 3572
+    - 3572
+  label: 悼法伯知止和尚
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0516_J_002-mulu-36
+    span:
+    - body
+    - 3635
+    - 3635
+  label: 挽劉翰林
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0516_J_002-mulu-37
+    span:
+    - body
+    - 3695
+    - 3695
+  label: 挽翀漢林檀越
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0516_J_002-mulu-38
+    span:
+    - body
+    - 3757
+    - 3757
+  label: 行狀
+  type: mulu
+  level: 1
+hash: sha256:3b9a5a72a6a7d747eec9c5a8b63c70a20c37459d28d70a48f2c321ec5fcaf9a1
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
